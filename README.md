@@ -23,10 +23,10 @@
 ```yaml
 ism:          Shoxrux Xonbabayev
 kasb:         O'qituvchi
-ish_joyi:     QDU — Maxsus pedagogika kafedrasi
-qo'shimcha:   Karyera markazi (bitiruvchilar monitoringi, "Kelajakka qadam")
+ish_joyi:     QDU 
+qo'shimcha:   Karyera markazi 
 loyiha:       Bilim — sun'iy intellekt asosidagi dars o'yinlari platformasi
-yo'nalish:    [Maxsus pedagogika, Ta'limda raqamli texnologiyalar, Sun'iy intellekt]
+yo'nalish:    [pedagogika, Ta'limda raqamli texnologiyalar, Sun'iy intellekt]
 ```
 
 - **QDU Maxsus pedagogika kafedrasi**da o'qituvchiman.
